@@ -1,1 +1,0 @@
-Using Wordpress for the CRUD
